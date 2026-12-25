@@ -1,0 +1,16 @@
+h1{
+    display: inline-block;
+    background: linear-gradient(90deg, #ff0000, #ffd500, #3cff00, #0055ff);
+    background-size: 200% auto;
+    background-position: left center;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    transition: background-position 0.5s ease;
+}
+
+h1:hover{
+    background-position: right center;
+    -webkit-text-fill-color: transparent;   
+}
